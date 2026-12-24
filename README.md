@@ -9,21 +9,24 @@ Recipes, meal planning and calorie tracking in one Flutter app.
 ## Features
 
 - Recipe feed with ingredients, steps, reviews and favourites
-- Meal calendar with estimated ingredient cost
+- Meal calendar with reminders and a shopping list built from planned recipes
 - Calorie goals, weight log and BMI calculator
 - Nutrition label scanning and barcode lookup
 - Community tips, follows and badges
+- In-app problem reports with status tracking
 - 23 interface languages
 
 ## Screens
 
 | | |
 |---|---|
-| ![Discover](assets/previews/preview-1.png) | ![Onboarding](assets/previews/preview-2.png) |
-| ![Home and search](assets/previews/preview-3.png) | ![Progress and BMI](assets/previews/preview-4.png) |
-| ![Calendar](assets/previews/preview-5.png) | ![Plan](assets/previews/preview-6.png) |
+| ![Home](assets/previews/preview-1.png) | ![Recipe](assets/previews/preview-2.png) |
+| ![Ingredients](assets/previews/preview-3.png) | ![Meal schedule](assets/previews/preview-4.png) |
+| ![Shopping list](assets/previews/preview-5.png) | ![Progress](assets/previews/preview-6.png) |
 
-Screenshots come from a web test build; the app targets Android and iOS.
+[Watch the demo video](assets/promo.mp4)
+
+Screenshots and video come from a web test build of the app, which targets Android and iOS.
 
 ## Built with
 
