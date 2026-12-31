@@ -6,6 +6,8 @@ Recipes, meal planning and calorie tracking in one Flutter app.
 
 ![Nakar tour](promo.gif)
 
+**[Live demo](https://nakar.vercel.app)**
+
 ## Features
 
 - Recipe feed with ingredients, steps, reviews and favourites
