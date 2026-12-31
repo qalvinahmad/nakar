@@ -37,3 +37,8 @@ The source code lives in a private repository.
 ![Private repository](assets/source/private-repo.png)
 
 © Alvin Ahmad
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
